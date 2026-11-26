@@ -1,0 +1,27 @@
+{
+  "name": "pulseodds-solana",
+  "version": "1.0.0",
+  "description": "PulseOdds: Solana Paradigm pm-AMM Prediction Markets + Live Pyth Perps Delta-Hedge Desk",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "verify:devnet": "node scripts/verify_devnet_pmamm.mjs"
+  },
+  "dependencies": {
+    "@pm-amm/sdk": "^0.2.0",
+    "@solana/web3.js": "^1.99.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
